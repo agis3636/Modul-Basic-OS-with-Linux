@@ -2,7 +2,7 @@
 
 **Docker – Install Docker Engine on Ubuntu**
 
-[https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/?utm_source=chatgpt.com)
+![https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/?utm_source=chatgpt.com)
 
 
 ### **2. Dokumentasi konfigurasi user tanpa sudo**
