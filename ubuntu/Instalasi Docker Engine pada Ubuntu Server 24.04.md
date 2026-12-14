@@ -1,3 +1,22 @@
+## Dokumentasi instalasi Docker Engine**
+
+**Docker – Install Docker Engine on Ubuntu**
+
+[https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/?utm_source=chatgpt.com)
+
+
+### **2. Dokumentasi konfigurasi user tanpa sudo**
+
+**Docker – Linux Post-installation Steps**
+
+[https://docs.docker.com/engine/install/linux-postinstall/](https://docs.docker.com/engine/install/linux-postinstall?utm_source=chatgpt.com)
+
+
+---
+---
+---
+
+
 ## 1. Instalasi Dependensi
 
 Jalankan perintah:
